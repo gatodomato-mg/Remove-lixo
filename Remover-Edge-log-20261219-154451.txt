@@ -1,0 +1,37 @@
+﻿2026-12-19 15:44:51 [INFO] === Remover-Edge iniciado ===
+2026-12-19 15:44:51 [INFO] Modo: EXECUTAR
+2026-12-19 15:44:51 [INFO] Log: C:\Users\Administrator\Desktop\Remove-lixo\Remover-Edge-log-20261219-154451.txt
+2026-12-19 15:44:52 [INFO] Pasta Base do Edge: C:\Program Files (x86)\Microsoft\Edge
+2026-12-19 15:44:52 [INFO] Versao encontrada: nenhuma
+2026-12-19 15:44:52 [INFO] Pacotes Appx do Edge: 0
+2026-12-19 15:44:52 [INFO] Processos do Edge em execucao: 0
+2026-12-19 15:44:52 [INFO] Navegador padrao atual: BraveHTML
+2026-12-19 15:44:52 [INFO] Navegador alternativo disponivel: BraveHTML
+2026-12-19 15:44:53 [WARN] Nao foi possivel criar ponto de restauracao: This command cannot be run due to the following error: the service cannot be started because it is disabled or does not have enabled devices associated with it.
+2026-12-19 15:44:53 [INFO] Criando backup em C:\Users\Administrator\Desktop\Remove-lixo\Backup-Edge-20261219-154451
+2026-12-19 15:44:53 [OK] Backup de registro: HKCU\Software\Microsoft\EdgeUpdate
+2026-12-19 15:44:53 [OK] Backup de registro: HKLM\Software\Microsoft\EdgeUpdate
+2026-12-19 15:44:53 [OK] Backup de registro: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall
+2026-12-19 15:44:53 [OK] Backup de registro: HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall
+2026-12-19 15:44:54 [INFO] Iniciando a remocao...
+2026-12-19 15:44:55 [WARN] setup.exe oficial nao encontrado; tentando remover o pacote Appx.
+2026-12-19 15:44:55 [INFO] Nenhum pacote Appx do Edge encontrado.
+2026-12-19 15:44:55 [INFO] Removendo pasta C:\Program Files (x86)\Microsoft\EdgeCore
+2026-12-19 15:44:55 [OK] Pasta removida: C:\Program Files (x86)\Microsoft\EdgeCore
+2026-12-19 15:44:55 [INFO] Removendo pasta C:\Program Files (x86)\Microsoft\EdgeUpdate
+2026-12-19 15:44:55 [WARN] Nao foi possivel remover C:\Program Files (x86)\Microsoft\EdgeUpdate: Access to the path 'msedgeupdate.dll' is denied.
+2026-12-19 15:44:56 [INFO] Nenhum pacote Appx do Edge encontrado.
+2026-12-19 15:44:57 [OK] Servico desabilitado: edgeupdate
+2026-12-19 15:44:57 [OK] Servico desabilitado: edgeupdatem
+2026-12-19 15:44:57 [OK] Servico desabilitado: MicrosoftEdgeElevationService
+2026-12-19 15:44:57 [INFO] Associacao .htm ja nao e do Edge (BraveHTML); mantendo.
+2026-12-19 15:44:57 [INFO] Associacao .html ja nao e do Edge (BraveHTML); mantendo.
+2026-12-19 15:45:01 [INFO] === Verificacao ===
+2026-12-19 15:45:01 [INFO] Processos do Edge: 0
+2026-12-19 15:45:01 [INFO] Pasta do Edge existe: False
+2026-12-19 15:45:01 [INFO] Pastas extras do Edge: 1
+2026-12-19 15:45:01 [INFO] Pacotes Appx do Edge: 0
+2026-12-19 15:45:01 [INFO] Tarefas com Edge: 0
+2026-12-19 15:45:01 [INFO] Servicos do Edge presentes: 3
+2026-12-19 15:45:01 [WARN] Restou: pastas extras do Edge ainda existem
+2026-12-19 15:45:01 [ERROR] A remocao nao ficou completa. Revise o log e a pasta de backup.

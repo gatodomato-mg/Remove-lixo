@@ -1,0 +1,38 @@
+﻿STATUS FINAL - REMOÃ‡ÃƒO DO EDGE
+Data: 2026-12-19
+
+RESULTADO: Edge removido da mÃ¡quina.
+
+REMOVIDO
+- Pacote Appx Microsoft.MicrosoftEdge.Stable.
+- Pastas: C:\Program Files (x86)\Microsoft\Edge, EdgeCore (~2,9 GB),
+  EdgeUpdate (~415 MB) e Temp (vazia).
+- Atalhos, tarefas agendadas, chaves de registro, entrada de desinstalaÃ§Ã£o
+  e tratador do protocolo microsoft-edge:.
+- AssociaÃ§Ãµes .htm/.html e http para BraveHTML.
+- ServiÃ§os edgeupdate, edgeupdatem e MicrosoftEdgeElevationService.
+- Processo MicrosoftEdgeUpdate.
+
+MANTIDO POR SUA ESCOLHA
+- C:\Program Files (x86)\Microsoft\EdgeWebView (WebView2 Runtime, ~1,14 GB):
+  nÃ£o Ã© o Edge, Ã© o runtime embarcado usado por alguns apps.
+- %LOCALAPPDATA%\Microsoft\Edge (~4,74 MB): perfil do Edge.
+- Backups e logs em Remove-lixo\Backup-Edge-* e Remover-Edge-log-*.txt.
+
+VERIFICAÃ‡ÃƒO FINAL
+- Pacotes Appx do Edge: 0
+- Processos msedge/MicrosoftEdgeUpdate: 0
+- Tarefas com Edge: 0
+- ServiÃ§os com Edge: 0
+- Pastas Edge, EdgeCore, EdgeUpdate e Temp: ausentes
+- msedge.exe em Program Files: 0
+- PadrÃ£o http, .htm e .html: BraveHTML
+- Tratador microsoft-edge:: removido
+
+OBSERVAÃ‡ÃƒO
+O log de 15:44:51 marca "incompleto" porque o EdgeUpdate estava em uso;
+ele foi removido logo em seguida. Esta Ã© a verificaÃ§Ã£o final.
+
+Se quiser apagar o perfil: use -PurgeProfile (perda permanente).
+Se quiser apagar o WebView2: use -RemoveWebView2 (pode quebrar apps).
+Backups e logs podem ser apagados depois de confirmar que tudo funcionou.

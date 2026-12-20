@@ -1,0 +1,18 @@
+﻿2026-12-19 15:43:35 [INFO] === Remover-Edge iniciado ===
+2026-12-19 15:43:35 [INFO] Modo: SIMULACAO (nada sera alterado)
+2026-12-19 15:43:35 [INFO] Log: C:\Users\Administrator\Desktop\Remove-lixo\Remover-Edge-log-20261219-154335.txt
+2026-12-19 15:43:35 [INFO] Pasta Base do Edge: C:\Program Files\Microsoft\Edge
+2026-12-19 15:43:35 [INFO] Versao encontrada: nenhuma
+2026-12-19 15:43:35 [INFO] Pacotes Appx do Edge: 0
+2026-12-19 15:43:35 [INFO] Processos do Edge em execucao: 0
+2026-12-19 15:43:35 [INFO] Navegador padrao atual: BraveHTML
+2026-12-19 15:43:35 [INFO] Navegador alternativo disponivel: BraveHTML
+2026-12-19 15:43:35 [INFO] SIMULACAO: os passos que seriam executados sao:
+2026-12-19 15:43:35 [INFO]   1. Fechar os processos do Edge.
+2026-12-19 15:43:35 [INFO]   2. Rodar o desinstalador oficial, se existir, e remover o pacote Appx.
+2026-12-19 15:43:35 [INFO]   3. Remover as pastas do Edge que sobrarem.
+2026-12-19 15:43:35 [INFO]   4. Remover atalhos e tarefas agendadas e desabilitar os servicos do Edge.
+2026-12-19 15:43:35 [INFO]   5. Remover chaves de registro e ajustar .htm/.html para BraveHTML.
+2026-12-19 15:43:35 [INFO]   6. Manter o perfil do Edge (use -PurgeProfile para apagar).
+2026-12-19 15:43:35 [INFO]   7. Manter o WebView2 Runtime.
+2026-12-19 15:43:35 [OK] Simulacao concluida. Nada foi alterado.

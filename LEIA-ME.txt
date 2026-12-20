@@ -1,0 +1,60 @@
+﻿REMOVER MICROSOFT EDGE - LEIA ANTES
+
+Este programa remove o Microsoft Edge e restos dele no Windows.
+Nao e oficial da Microsoft e nao tem suporte dela.
+
+ANTES DE COMECAR
+- Tenha outro navegador instalado e definido como padrao (Brave, Chrome
+  ou Firefox). Sem isso o script aborta para nao deixar a maquina sem
+  navegador.
+- Salve o que precisa do Edge (senhas, favoritos, historico) se quiser
+  manter. Por padrao o script NAO apaga o perfil do Edge.
+- O script tenta criar um ponto de restauracao; se nao conseguir, faca
+  seu proprio backup do PC.
+- Esteja ciente de que o Windows Update pode voltar a instalar o Edge.
+
+COMO USAR
+1) Execute Simular-Edge.bat para ver o que seria feito. Nao altera nada.
+2) Se estiver de acordo, execute Remover-Edge.bat. Ele pede para elevar
+   a permissao de administrador e para digitar REMOVER.
+3) Ao final, reinicie o PC e rode a simulacao de novo para confirmar que
+   o Edge nao voltou.
+
+OPCOES (PowerShell)
+-Execute            remover de verdade
+-PurgeProfile       tambem apaga o perfil local do Edge (historico, senhas,
+                    bookmarks). Perda permanente, sem backup.
+-RemoveWebView2     tambem apaga o WebView2 Runtime. Apps como Outlook novo,
+                    Teams e outros que usam WebView2 podem quebrar. Por
+                    padrao o WebView2 e mantido.
+
+Exemplo:
+powershell -ExecutionPolicy Bypass -File .\Remover-Edge.ps1 -Execute -PurgeProfile
+
+O QUE E REMOVIDO
+- Processos do Edge, desinstalador oficial, pacote Appx e pastas do Edge.
+- Atalhos, tarefas agendadas e servicos do Edge (removidos; se o Windows impedir, desabilitados).
+- Chaves de registro do Edge e entradas de desinstalacao.
+- Associacoes .htm/.html para o navegador padrao alternativo.
+- Tratador do protocolo microsoft-edge:. Links que usam esse protocolo
+  podem parar de abrir.
+
+O QUE FICA / LIMITACOES
+- O perfil do Edge fica por padrao em %LOCALAPPDATA%\Microsoft\Edge.
+  Use -PurgeProfile para apagar.
+- A pasta Backup-Edge-* contem exportacoes de registro usadas para reversao.
+  Apague depois de confirmar que tudo funcionou, se quiser evitar rastro.
+- Nao e possivel garantir "zero rastro" absoluto: logs de evento do
+  Windows, Prefetch, historico de atualizacoes, indexacao e outros registros
+  podem conter residuos. Remover tudo isso com seguranca nao e pratico.
+- O Windows Update/Store pode reinstalar o Edge. Apos reiniciar, verifique.
+- Recursos do Windows que dependem do Edge (Widgets, Noticias, Pesquisa,
+  Dicas, alguns apps) podem falhar ou abrir outro navegador.
+- O WebView2 nao e o Edge; e um runtime embarcado. Manter preserva apps.
+- Para limpeza absoluta, a unica forma e reinstalar o Windows sem Edge
+  (ou usar Linux), nao um script de remocao.
+
+SE ALGUMA COA QUEBRAR
+- Reinstale o Edge pela Microsoft Store ou em https://microsoft.com/edge.
+- Ou use o ponto de restauracao criado antes.
+- Os backups de registro estÃ£o em Backup-Edge-*.
